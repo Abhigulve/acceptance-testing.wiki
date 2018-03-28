@@ -7,3 +7,4 @@
 
   *  User has to feed json which having ids of UI components i.e.button id,textBox id etc.
    Then user to give action i.e. click, set value to textbox etc.
+  * After json feed our framework will do the rest 
